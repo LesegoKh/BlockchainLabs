@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar {
+            width: 100vw;
+            position: fixed;
+            z-index: 1000;
+        }
+        /* Hero Section Styling */
+        .hero-section {
+            background-image: url('./imgs/rig1.jpg'); /* Replace with your image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 80vh; /* Full-screen height */
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .hero-section p {
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+
+            .hero-section p {
+                font-size: 1rem;
+            }
+        }
+
+        /* Image and Text Sections */
+        .img-text-section {
+            padding: 60px 0;
+        }
+
+        .img-text-section img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+     <!-- Navbar -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="./index.html">BlockchainLabs</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./Projects.html">PROJECTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./Gallery.html">GALLERY</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./About.html">ABOUT</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 style="color: orange;font-size:48px;">Blockchain Labs</h1>
+            <h2 style="color: #fff;font-size:36px; margin-left:60px;">Web3-ing since 2020!</h2>
+        </div>
+    </section>
+
+    <!-- Three Equal Columns Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <div class="p-4 border rounded">
+                        
+                        <img style="height:60px; width:60px;" src="./ethereum-eth-logo.png">
+                        <div id="eth-price-container">
+                            <h3>Ethereum Live Price</h3>
+                            <p id="eth-price">Loading...</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded">
+                        <img style="height:60px; width:60px;" src="./bitcoin-btc-logo.png">
+                        <div id="bitcoin-price-container">
+                            <h3>Bitcoin Live Price</h3>
+                            <p id="bitcoin-price">Loading...</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded">
+                        <img style="height:60px; width:60px;" src="./ravencoin-rvn-logo.png">
+                        <div id="rav-price-container">
+                            <h3>Ravencoin Live Price</h3>
+                            <p id="rav-price">Loading...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p style="text-align: center;"> All Live prices updated every 60 seconds!</p>
+    </section>
+
+    <!-- Image Left, Text Right Section -->
+     <h1 style="text-align: center;">About Us</h1>
+    <h2 style="text-align: center;">Meet The Team</h2>
+    <section class="img-text-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="./imgs/LSG.jpg" alt="Placeholder Image">
+                </div>
+                <div class="col-md-6">
+                    <h3>Lesego(Co-Founder)</h3>
+                    <p>Co-Founder of Blockchain Labs.<br> Specializes in everything I.T - Certified Cisco Network Technician & Full Stack Web Developer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Right, Text Left Section -->
+    <section class="img-text-section bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 order-md-2">
+                    <img src="https://via.placeholder.com/600x400" alt="Placeholder Image">
+                </div>
+                <div class="col-md-6 order-md-1">
+                    <h3>Oratile Pudule (Co-Founder)</h3>
+                    <p>Co-Founder of BlockchainLabs. <br> Certified Electrical Technician with a background in Solar Electricity Generation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer style="text-align: center;">
+        <h6>Reach Us!</h6>
+        <img src="" alt="QR_Code">
+
+        <h6>Youtube</h6>
+        <h6>Gmail</h6> 
+        &copy; 2024 - BlockchainLabs
+    </footer>
+    <script>
+        async function fetchEthPrice() {
+            try {
+                const response = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd');
+                const data = await response.json();
+                const price = data.ethereum.usd;
+                document.getElementById('eth-price').textContent = `$${price.toLocaleString()}`;
+            } catch (error) {
+                document.getElementById('eth-price').textContent = 'Error fetching price';
+                console.error('Error fetching Ethereum price:', error);
+            }
+        }
+
+        // Call the function on page load
+        fetchEthPrice();
+
+        // Refresh price every minute
+        setInterval(fetchEthPrice, 60000);
+
+        
+
+        // Function to fetch Bitcoin price
+        async function fetchBitcoinPrice() {
+            try {
+                const response = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd');
+                const data = await response.json();
+                const price = data.bitcoin.usd;
+                document.getElementById('bitcoin-price').textContent = `$${price.toLocaleString()}`;
+            } catch (error) {
+                document.getElementById('bitcoin-price').textContent = 'Error fetching price';
+                console.error('Error fetching Bitcoin price:', error);
+            }
+        }
+
+        // Call the function on page load
+        fetchBitcoinPrice();
+
+        // Refresh price every minute
+        setInterval(fetchBitcoinPrice, 60000);
+
+        async function fetchRavPrice() {
+            try {
+                const response = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=ravencoin&vs_currencies=usd');
+                const data = await response.json();
+                const price = data.ravencoin.usd;
+                document.getElementById('rav-price').textContent = `$${price.toLocaleString()}`;
+            } catch (error) {
+                document.getElementById('rav-price').textContent = 'Error fetching price';
+                console.error('Error fetching Ethereum price:', error);
+            }
+        }
+
+        // Call the function on page load
+        fetchRavPrice();
+
+        // Refresh price every minute
+        setInterval(fetchRavPrice, 60000);
+    </script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

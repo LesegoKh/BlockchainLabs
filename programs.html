@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Containers</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+
+       
+        /* Style for the containers */
+        .container-box {
+            background-color: #f8f9fa;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .navbar {
+            z-index: 1000;
+            width: 100vw;
+            position: fixed;
+        }
+
+        /* Additional styling for large screens */
+        @media (min-width: 768px) {
+            .container-box {
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+     <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="./index.html">BlockchainLabs</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="./index.html">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./Projects.html">PROJECTS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./Gallery.html">GALLERY</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./About.html">ABOUT</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <div class="container py-5"><br>
+        <h3 style="text-align: center;">Computer Programming</h3>
+        <h5>Languages We Use</h5>
+        <h2>Web 2.0 </h2>
+        <div class="row justify-content-center">
+            <!-- Container 1 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>HTML & CSS: </h3>
+                <img style="height: 100px; width:150px;float:left" src="./htmlCSS.jpg" alt="HTML&CSS"><br>
+                <p>
+                    Markup language is used to create static web pages and web applications. CSS is a style sheet language responsible for the presentation/styling of documents written in a markup language.</p>
+            </div>
+
+            <!-- Container 2 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>Javascript</h3>
+                <img style="height: 100px; width:150px;float:left" src="./js.png" alt="Javascript">
+                <p> Core technology of the Web, 99% of websites use JavaScript. <br> Its used by developers to make web pages interactive. It allows developers to create dynamically updating content, use animations, pop-up menus, clickable buttons, control multimedia, etc.
+
+                    </p>
+            </div>
+
+            <!-- Container 3 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>React.js</h3>
+                <img style="height: 100px; width:150px; float:left;" src="./react.png" alt="React_js">
+                <p>React is a JavaScript package that simplifies the construction of graphic user interfaces.<br> React is a UI development tool that'll get a visually-appealing website up in little time. It spares you the trouble of diving into complicated JavaScript codes</p>
+            </div>
+
+            <h2>Web 3.0 </h2>
+            <!-- Container 4 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>Solidity.js</h3>
+                <img style="height: 100px; width:150px;float:left" src="./imgs/solidity-logo.webp" alt="Solidity"><br>
+                <p>Solidity is the primary language used to develop smart contracts for Ethereum as well as other private blockchains</p>
+            </div>
+            
+        </div>
+    </div>
+    
+    <hr>
+    <footer style="text-align: center;">
+        <h6>Reach Us!</h6>
+        <img src="" alt="QR_Code">
+
+        <h6>Youtube</h6>
+        <h6>Gmail</h6> 
+        Blockchain Labs &copy; 2024
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

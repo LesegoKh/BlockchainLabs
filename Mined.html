@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Containers</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+
+        .navbar {
+            width: 100vw;
+            z-index: 1000;
+            position: fixed;
+        }
+        /* Style for the containers */
+        .container-box {
+            background-color: #f8f9fa;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Additional styling for large screens */
+        @media (min-width: 768px) {
+            .container-box {
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+     <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="./index.html">BlockchainLabs</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="./index.html">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./Projects.html">PROJECTS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./Gallery.html">GALLERY</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./About.html">ABOUT</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <div class="container py-5"><br>
+        <h3 style="text-align: center;">Mined Coins</h3>
+        
+        
+        <div class="row justify-content-center">
+            <!-- Container 1 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>Basic Attention Token(BAT)</h3>
+                <img style="height: 100px; width:100px;float:left;" src="./basic-attention-token-bat-logo.png" alt="BAT">
+                <p>A token of exchange in a secure, anonymous, opt-in advertising
+                    system based in the browser and the mobile app webview. Users maintain privacy as they earn BAT for viewing ads.</p>
+                    <a href="https://basicattentiontoken.org/">Visit Site</a>
+            </div>
+
+            <!-- Container 2 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>Kaspa</h3>
+                <img style="height: 100px; width:100px;float:left;" src="./kaspa-kas-logo.png" alt="kaspa">
+                <p>Uses the GhostDAG protocol to enable faster transactions by allowing multiple blocks to coexist, improving scalability and efficiency.</p>
+                <a href="https://kaspa.org/">Visit Site</a>
+            </div>
+
+            <!-- Container 3 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>Ravencoin</h3>
+                <img style="height: 100px; width:100px;float:left;" src="./ravencoin-rvn-logo.png" alt="ravencoin">
+                <p>A peer-to-peer blockchain, handling the efficient creation and transfer of assets from one party to another.<br>Ravencoin can be used to issue tokens that represent real world assets such as gold, shares of stock, virtual goods, rewards, and many other asset types.</p>
+                <a href="https://ravencoin.org/">Visit Site</a>
+            </div>
+
+            
+            <!-- Container 4 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>Bitcoin</h3>
+                <img style="height: 100px; width:100px;float:left;" src="./bitcoin-btc-logo.png" alt="bitcoin">
+                <p>Bitcoin is the currency of the Internet - A distributed, worldwide, decentralized digital money used for encrypted, peer-to-peer transactions without needing a central bank.</p><br>
+                <a href="https://bitcoin.org/en/">Visit Site</a>
+            </div>
+            
+            <!-- Container 5 -->
+            <div class="col-12 col-md-10 container-box">
+                <h3>Ethereum</h3>
+                <img style="height: 100px; width:120px;float:left;" src="./ethereum-eth-logo.png" alt="">
+                <p>Ethereum allows anyone to deploy permanent and immutable decentralized applications onto it. - Decentralized finance (DeFi) applications provide financial instruments that do not directly rely on financial intermediaries like brokerages, exchanges, or banks.</p>
+                <a href="https://ethereum.org/en/">Visit Site</a>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <footer style="text-align: center;">
+        <h6>Reach Us!</h6>
+        <img src="" alt="QR_Code">
+
+        <h6>Youtube</h6>
+        <h6>Gmail</h6> 
+        Blockchain Labs &copy; 2024
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
